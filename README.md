@@ -2,7 +2,7 @@
 
 Reusable instructions for organizing and reviewing MonkeyUpload Inboxes in ChatGPT, Claude and compatible agents. This repository contains skills and documentation, not the MonkeyUpload application or anyone's documents.
 
-**Release 1.0.0:** [Download the skill-only ZIP](https://github.com/avdbvip/monkeyupload-skills/releases/download/v1.0.0/organize-monkeyupload-inbox-1.0.0.zip) · [Release notes and checksums](https://github.com/avdbvip/monkeyupload-skills/releases/tag/v1.0.0)
+**Release 1.0.0:** [Download the skill-only ZIP](https://github.com/Bobby-Guru/monkeyupload-skills/releases/download/v1.0.0/organize-monkeyupload-inbox-1.0.0.zip) · [Release notes and checksums](https://github.com/Bobby-Guru/monkeyupload-skills/releases/tag/v1.0.0)
 
 ## Start here
 
