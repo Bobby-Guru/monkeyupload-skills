@@ -1,0 +1,4 @@
+interface:
+  display_name: "MonkeyUpload Inbox Organizer"
+  short_description: "Review and file workspace Inboxes with MCP"
+  default_prompt: "Use $organize-monkeyupload-inbox to review and file all accessible workspace Inboxes, leaving uncertain documents unresolved."

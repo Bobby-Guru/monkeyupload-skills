@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "repository": "https://github.com/avdbvip/monkeyupload-skills",
+  "skills": [
+    {
+      "name": "organize-monkeyupload-inbox",
+      "display_name": "MonkeyUpload Inbox Organizer",
+      "version": "1.0.0",
+      "path": "skills/organize-monkeyupload-inbox",
+      "archive": "organize-monkeyupload-inbox-1.0.0.zip",
+      "authored": "2026-12-29",
+      "permissions": "Uses the caller's existing MonkeyUpload permissions; grants no access."
+    }
+  ]
+}
