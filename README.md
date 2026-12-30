@@ -2,7 +2,7 @@
 
 Reusable instructions for organizing and reviewing MonkeyUpload Inboxes in ChatGPT, Claude and compatible agents. This repository contains skills and documentation, not the MonkeyUpload application or anyone's documents.
 
-**Release 1.0.0:** [Download the skill-only ZIP](https://github.com/Bobby-Guru/monkeyupload-skills/releases/download/v1.0.0/organize-monkeyupload-inbox-1.0.0.zip) · [Release notes and checksums](https://github.com/Bobby-Guru/monkeyupload-skills/releases/tag/v1.0.0)
+**Release 1.0.1:** [Download the skill-only ZIP](https://github.com/Bobby-Guru/monkeyupload-skills/releases/download/v1.0.1/organize-monkeyupload-inbox-1.0.1.zip) · [Release notes and checksums](https://github.com/Bobby-Guru/monkeyupload-skills/releases/tag/v1.0.1)
 
 ## Start here
 
@@ -14,7 +14,7 @@ Reusable instructions for organizing and reviewing MonkeyUpload Inboxes in ChatG
 
 ### Review and file all accessible Inboxes
 
-> Use MonkeyUpload Inbox Organizer to organize, review and file all documents in the Inboxes of every workspace I can access. Load each workspace's current business context, accounting rules, available categories and tracking, workflow requirements and saved AI knowledge where available. Inspect the document evidence and correct supported fields. Use my signed-in Chrome browser where needed. Leave uncertain or blocked documents unresolved and report why. Do not approve, pay, delete, change workspace settings, import outside files or start paid reading.
+> Use MonkeyUpload Inbox Organizer to organize, review and file all documents in the Inboxes of every workspace I can access. Load each workspace's current business context, accounting rules, available categories and tracking, workflow requirements and saved AI knowledge where available. Inspect the document evidence and correct supported fields. Organize contacts too: check for duplicates, reuse matches, create missing contacts supported by the documents, and select the correct main contact and roles before review and filing. Use my signed-in Chrome browser where needed. Leave uncertain or blocked documents unresolved and report why. Do not approve, pay, delete, change workspace settings, import outside files or start paid reading.
 
 ### Start with advice only
 
@@ -50,7 +50,7 @@ The skill and MCP can be distributed together by a supported client plugin. MCP 
 
 ## Download and version
 
-Current skill version: **1.0.0**, authored **29 December 2026**. See [catalog.json](catalog.json). This date identifies the release, not the current state of any workspace. Live workspace data is read each run.
+Current skill version: **1.0.1**, authored **30 December 2026**. See [catalog.json](catalog.json). This date identifies the release, not the current state of any workspace. Live workspace data is read each run.
 
 The canonical skill source is [skills/organize-monkeyupload-inbox](skills/organize-monkeyupload-inbox). For a single-file explanation, read its [SKILL.md](skills/organize-monkeyupload-inbox/SKILL.md); an installation needs the complete folder, including its references.
 
@@ -84,3 +84,4 @@ Put company-specific settings in the workspace, not in this public skill. Report
 No tokens, signed URLs, customer data or application source belong here. The running application remains the authority for access, review and filing rules. Public source does not grant access to any MonkeyUpload workspace.
 
 License: no open-source license has been selected for this repository yet. Do not assume public visibility grants an unrestricted redistribution license.
+
