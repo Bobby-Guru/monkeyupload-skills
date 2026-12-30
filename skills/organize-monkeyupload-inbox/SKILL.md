@@ -55,6 +55,16 @@ Before each dependent save, use fresh versions/current values and required token
 
 Use one unique `request_id` per intended change and retain it. If the outcome is unknown, call `get_change_status` with that exact ID. An empty/not_confirmed result does not prove that nothing changed. Do not resend under a new ID, repeat an irreversible operation, or duplicate the action through Chrome. Reconcile or report the uncertain result first.
 
+## Organize and select contacts
+
+Treat contact organization as part of document organization. Every document needs at least one selected, evidence-backed contact and an appropriate main contact before it is considered complete or filed; a free-text party name is not a selected contact. Use the actual issuer/supplier for an incoming invoice, the customer for an outgoing invoice, the relevant counterparty for an agreement, and the subject organisation or person for an internal document. Link other material parties with supported roles when relevant. Do not select the workspace itself merely to conceal a missing counterparty.
+
+Before creating a contact, page through or search existing workspace contacts. Compare normalized legal/trading names and available registration/VAT identifiers, then email/domain and address as corroboration. Reuse an existing match; inspect possible matches before deciding. Never create duplicates for punctuation, spelling variants, invoice instances or different roles. Do not merge contacts automatically. Keep a contact-resolution map during a batch and repeat a fresh duplicate check before each creation.
+
+When the user authorizes creating needed contacts as part of organization, create only missing contacts supported by the document. Save supported ordinary contact details and correct material gaps in existing contacts without overwriting newer confirmed information with old invoice addresses. Unknown stays empty; do not invent people or contact information. If contact creation is not authorized, obtain that authorization or report the missing contact rather than claiming completion. Do not bypass identity/HR restrictions.
+
+Use the ordinary contact tools and their version/links tokens. Linking alone does not choose the main contact: explicitly select the appropriate main contact and role, then read back the links. Refresh any review made stale by contact changes. For an already-filed document, preserve its filing and storage identity; do not move or file it a second time merely to add contacts. Leave genuinely unidentifiable documents unresolved instead of creating a fictional contact.
+
 ## Review and file
 
 After edits, reread the current document and workflow. Check all open Information items, tax/split-line checks and required approvals. Recording review is not approving. Do not simulate another approver or waive a rule.
